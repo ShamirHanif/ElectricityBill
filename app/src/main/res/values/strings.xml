@@ -23,7 +23,7 @@
         The charges are recalculated automatically.</string>
 
     <!-- About page -->
-    <string name="app_website">https://github.com/YOUR_GITHUB_USERNAME/ElectricityBill</string>
+    <string name="app_website">https://github.com/ShamirHanif/ElectricityBill</string>
 
     <string name="about_description" formatted="false">Electricity Bill Estimator
         calculates your monthly electricity bill using the block tariff
