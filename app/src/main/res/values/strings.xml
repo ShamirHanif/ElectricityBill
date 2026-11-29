@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Helpful notices -->
+    <string name="notice_main">Choose the month, enter the units used and slide
+        to pick your rebate. Then press CALCULATE.</string>
+    <string name="notice_detail">Change any value and press UPDATE.
+        The charges are recalculated automatically.</string>
+
+    <!-- About page -->
+    <string name="app_website">https://github.com/YOUR_GITHUB_USERNAME/ElectricityBill</string>
+
+    <string name="about_description" formatted="false">Electricity Bill Estimator
+        calculates your monthly electricity bill using the block tariff
+        (21.8, 33.4, 51.6 and 54.6 sen/kWh), applies your rebate (0% to 5%)
+        and saves every result in a local SQLite database.</string>
+
+    <string name="about_instructions" formatted="false">1. On the main page, choose the month
+        from the drop-down list.
+        \n2. Enter the electricity units used (1 to 1000 kWh).
+        \n3. Slide the rebate bar to choose 0% to 5%.
+        \n4. Press CALCULATE. The total charges and final cost appear on the same page.
+        \n5. Press SAVE TO HISTORY to store the result.
+        \n6. Press VIEW BILL HISTORY to see all saved bills (month and final cost).
+        \n7. Tap any bill to see the full details. Change the values and press UPDATE,
+        or press DELETE to remove it.
+        \n8. Use the back arrow at the top to return to the previous page.</string>
+
+    <string name="copyright">Copyright © 2026 Mohamad Nurshamir Bin Mohamad Hanif.
+        All rights reserved.</string>
+</resources>
